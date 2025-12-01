@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Mobile Mechanical Ltd</title>
+        <link rel="icon" href="assets/favicon.ico" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="assets/styles.css" />
+    </head>
+    <body>
+        <main class="page">
+            <header class="hero">
+                <div class="logo-wrap">
+                    <img
+                        src="assets/logo.jpg"
+                        alt="Mobile Mechanical Ltd logo"
+                        class="logo"
+                        onerror="this.style.display='none'"
+                    />
+                    <div class="logo-fallback">Mobile Mechanical Ltd</div>
+                </div>
+
+                <p class="lead">
+                    Mobile Mechanical Ltd is a locally owned automotive service
+                    and spare parts workshop - located in the heart of beautiful
+                    Golden Bay &amp; Abel Tasman and Kahurangi National Parks.
+                    We service and repair all makes of vehicles, commercial
+                    marine aquaculture, and agricultural equipment. Our workshop
+                    is open Mon-Fri from 8am till 5pm.
+                </p>
+            </header>
+
+            <section class="contact">
+                <h2>Contact Information</h2>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <img src="assets/location.svg" class="icon" />
+                        <div>
+                            <div class="muted">Address</div>
+                            <div>
+                                <a
+                                    class="clickable"
+                                    href="https://maps.app.goo.gl/SRFweaR9wxvTrr3U7"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    >46 Motupipi Street Takaka 7110</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <img src="assets/call.svg" class="icon" />
+                        <div>
+                            <div class="muted">Phone</div>
+                            <div>
+                                <a class="clickable" href="tel:+6435257466"
+                                    >03 525 7466</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <img src="assets/email.svg" class="icon" />
+                        <div>
+                            <div class="muted">Email</div>
+                            <div>
+                                <a
+                                    class="clickable"
+                                    href="mailto:office@mobilemechanical.co.nz"
+                                    >office@mobilemechanical.co.nz</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <img src="assets/schedule.svg" class="icon" />
+                        <div>
+                            <div class="muted">Opening Hours</div>
+                            <div>Mon-Fri 8:00am-5:00pm</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="foot">
+                <small
+                    >&copy; <span id="year"></span> Mobile Mechanical Ltd — All
+                    rights reserved.</small
+                >
+            </footer>
+        </main>
+
+        <script>
+            document.getElementById("year").textContent =
+                new Date().getFullYear();
+        </script>
+    </body>
+</html>
